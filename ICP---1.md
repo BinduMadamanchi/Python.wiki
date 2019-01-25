@@ -1,6 +1,6 @@
 ### **1) What are the differences between Python version 2 and Version 3 ?**
 
-          ## **Python 2                                                                 Python 3 **
+          Python 2                                                                 Python 3 
 
  * Here the strings(normal string, byte string and              * Here the text strings are unicode by default.
    unicode string) are stored as ASCII by default.              
@@ -23,10 +23,11 @@
             Sample output:432
 
         ![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/reverse.PNG?raw=true)
+        
 
       * Take two numbers from user and perform arithmetic operations on them.
         
-         ![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/arithematic.PNG?raw=true)
+            ![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/arithematic.PNG?raw=true)
 
 ### 3) Write a program that accepts a sentence and prints the number of letters, wordsand digits in Sentence.
        Sample input: Python CS 5590
