@@ -1,3 +1,4 @@
+
 ### 1) What are the differences between Python version 2 and Version 3 ?
 
         ![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/difference.PNG?raw=true)
@@ -19,5 +20,5 @@
        Sample output: 
        Letters:8 words:3 Digits:4
 
-
+![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/arithematic.PNG?raw=true)
 
