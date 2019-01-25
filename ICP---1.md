@@ -2,7 +2,7 @@
 
 ### **Submitted by**
 
-**### **Member 1: Naga Bindu Madamanchi**
+### **Member 1: Naga Bindu Madamanchi**
 
 ### **Member 2: Rishitha Chowdary Bobba**
 
