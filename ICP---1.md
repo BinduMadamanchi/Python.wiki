@@ -8,7 +8,7 @@
             Sample input:234
             Sample output:432
 
-![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/reverse.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/q2%20output.JPG?raw=true)
         
 
       * Take two numbers from user and perform arithmetic operations on them.
@@ -21,5 +21,5 @@
        Sample output: 
        Letters:8 words:3 Digits:4
 
-
+![](https://github.com/BinduMadamanchi/Python/blob/master/ICP1/DOCUMENTATION/q3%20output.JPG?raw=true)
 
