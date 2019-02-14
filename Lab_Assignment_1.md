@@ -48,6 +48,47 @@ Output :
 
 Source Code :
 
+[SourceCode ](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/source/sets.py)
+
+Output :
+
+![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/question3.PNG?raw=true)
+
+### **Question4 : **  Given a string, find the longest substring withoutrepeating characters along with the length.Input: "pwwkew"Output: wke,3
+
+Approach followed : Here, we have ued the enumerate() function, which is used to iterate through a list while keeping track of the list items' indices.
+
+Source Code: 
+
+![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/ques4_code.JPG?raw=true)
+
+Output:
+
+![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/ques4_output.JPG?raw=true)
+
+### **Question 5: ** Write a python program to create any one of the following management systems. b.Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)Prerequisites: a. Your code should have at least five classesb. Your code should have _init_ constructor in all the classesc. Your code should show inheritance at least onced. Your code should have one super calle. Use of self is requiredf. Use at least one private data member in your codeg. Use multiple Inheritance at least onceh. Create instances of all classes and show the relationship between them.
+
+Approach Followed : 
+
+Source Code: 
+
+[Question5_SourceCode](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/source/library.py)
+
+Output : 
+
+![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/question5.PNG?raw=true)
+
+### **Question 6 :**  Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. Sample input:https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_StatesSample output:Save the table in this link into a file
+
+Approach Followed : 
+
+Source Code:
+
+[Question 6 SourceCode](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/source/soup.py)
+
+Output :
+
+![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/question%206.PNG?raw=true)
 
 
 
