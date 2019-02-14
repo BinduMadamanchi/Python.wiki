@@ -80,7 +80,7 @@ Output :
 
 ### **Question 6 :**  Program a code which download a webpage contains a table using Request library, then parse the page using Beautiful soup library. You should save the information about the states and their capitals in a file. Sample input:https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_StatesSample output:Save the table in this link into a file
 
-Approach Followed : 
+Approach Followed : with the use of beautiful soup, we just retrived the data from the page. The page consists of table with name 'wikitable'. Using this table name we extracted the information about the states and their capitals and we saved them as a text file.
 
 Source Code:
 
