@@ -17,7 +17,7 @@
 ###   **Deposit 250**
 ###   **Withdraw 100**
 ###   **Deposit 50**
-### **Then the output should be : **
+### Then the output should be : 
 ###  **Total amount -500**
 
  ### Approach Followed: Here, we have iitialized the variables that we are going to consider in our program and then given the choices for Depositing , withdrawing, Calculating total of a transaction log and to exit from task.
@@ -54,7 +54,7 @@ Output :
 
 ![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/question3.PNG?raw=true)
 
-### **Question4 : **  Given a string, find the longest substring withoutrepeating characters along with the length.Input: "pwwkew"Output: wke,3
+### Question4 :  Given a string, find the longest substring withoutrepeating characters along with the length.Input: "pwwkew"Output: wke,3
 
 Approach followed : Here, we have ued the enumerate() function, which is used to iterate through a list while keeping track of the list items' indices.
 
@@ -66,9 +66,9 @@ Output:
 
 ![](https://github.com/BinduMadamanchi/Python/blob/master/lab%20assignments/lab%201/documentation/ques4_output.JPG?raw=true)
 
-### **Question 5: ** Write a python program to create any one of the following management systems. b.Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)Prerequisites: a. Your code should have at least five classesb. Your code should have _init_ constructor in all the classesc. Your code should show inheritance at least onced. Your code should have one super calle. Use of self is requiredf. Use at least one private data member in your codeg. Use multiple Inheritance at least onceh. Create instances of all classes and show the relationship between them.
+### Question 5:  Write a python program to create any one of the following management systems. b.Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)Prerequisites: a. Your code should have at least five classes. b. Your code should have _init_ constructor in all the classesc. Your code should show inheritance at least onced. Your code should have one super calle. Use of self is requiredf. Use at least one private data member in your codeg. Use multiple Inheritance at least onceh. Create instances of all classes and show the relationship between them.
 
-Approach Followed : 
+Approach Followed : Based on the questions asked , we have used the inheritance concepts, used __init__ Constructor, called super method, used self keyword and created five classes. We have the Library Management System Example.
 
 Source Code: 
 
